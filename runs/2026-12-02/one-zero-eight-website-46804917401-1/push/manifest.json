@@ -1,0 +1,4430 @@
+{
+  "kind": "push",
+  "base": {
+    "sha": "850f14367ec266c85c9c83ef60d2261574cd2d76",
+    "label": "previous state of the branch"
+  },
+  "head": {
+    "sha": "504d8fbbbafb4fc1072af271b0c7436fee2910c6"
+  },
+  "counts": {
+    "changed": 117,
+    "added": 252,
+    "removed": 0,
+    "unchanged": 1484
+  },
+  "groups": [
+    {
+      "page": "/sport/",
+      "route": "/sport/",
+      "url": "/sport/",
+      "persona": "student",
+      "state": null,
+      "caseId": "sport__student",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.13696764137688794,
+          "files": {
+            "before": "images/sport__student/desktop-light-en/before.png",
+            "after": "images/sport__student/desktop-light-en/after.png",
+            "diff": "images/sport__student/desktop-light-en/diff.png",
+            "preview": "images/sport__student/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.13744914237208758,
+          "files": {
+            "before": "images/sport__student/desktop-light-ru/before.png",
+            "after": "images/sport__student/desktop-light-ru/after.png",
+            "diff": "images/sport__student/desktop-light-ru/diff.png",
+            "preview": "images/sport__student/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.13949039925067322,
+          "files": {
+            "before": "images/sport__student/desktop-dark-en/before.png",
+            "after": "images/sport__student/desktop-dark-en/after.png",
+            "diff": "images/sport__student/desktop-dark-en/diff.png",
+            "preview": "images/sport__student/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.14023862838075166,
+          "files": {
+            "before": "images/sport__student/desktop-dark-ru/before.png",
+            "after": "images/sport__student/desktop-dark-ru/after.png",
+            "diff": "images/sport__student/desktop-dark-ru/diff.png",
+            "preview": "images/sport__student/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.17364099151300968,
+          "files": {
+            "before": "images/sport__student/tablet-light-en/before.png",
+            "after": "images/sport__student/tablet-light-en/after.png",
+            "diff": "images/sport__student/tablet-light-en/diff.png",
+            "preview": "images/sport__student/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.17486106808333238,
+          "files": {
+            "before": "images/sport__student/tablet-light-ru/before.png",
+            "after": "images/sport__student/tablet-light-ru/after.png",
+            "diff": "images/sport__student/tablet-light-ru/diff.png",
+            "preview": "images/sport__student/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.1777391483942033,
+          "files": {
+            "before": "images/sport__student/tablet-dark-en/before.png",
+            "after": "images/sport__student/tablet-dark-en/after.png",
+            "diff": "images/sport__student/tablet-dark-en/diff.png",
+            "preview": "images/sport__student/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.17945324760924913,
+          "files": {
+            "before": "images/sport__student/tablet-dark-ru/before.png",
+            "after": "images/sport__student/tablet-dark-ru/after.png",
+            "diff": "images/sport__student/tablet-dark-ru/diff.png",
+            "preview": "images/sport__student/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.09315496905073452,
+          "files": {
+            "before": "images/sport__student/mobile-light-en/before.png",
+            "after": "images/sport__student/mobile-light-en/after.png",
+            "diff": "images/sport__student/mobile-light-en/diff.png",
+            "preview": "images/sport__student/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.09335865780310225,
+          "files": {
+            "before": "images/sport__student/mobile-light-ru/before.png",
+            "after": "images/sport__student/mobile-light-ru/after.png",
+            "diff": "images/sport__student/mobile-light-ru/diff.png",
+            "preview": "images/sport__student/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.10113681709772915,
+          "files": {
+            "before": "images/sport__student/mobile-dark-en/before.png",
+            "after": "images/sport__student/mobile-dark-en/after.png",
+            "diff": "images/sport__student/mobile-dark-en/diff.png",
+            "preview": "images/sport__student/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.10192556414778638,
+          "files": {
+            "before": "images/sport__student/mobile-dark-ru/before.png",
+            "after": "images/sport__student/mobile-dark-ru/after.png",
+            "diff": "images/sport__student/mobile-dark-ru/diff.png",
+            "preview": "images/sport__student/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/",
+      "route": "/sport/",
+      "url": "/sport/",
+      "persona": "student",
+      "state": "completed",
+      "caseId": "sport__student__completed",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__completed/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__completed/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/",
+      "route": "/sport/",
+      "url": "/sport/",
+      "persona": "student",
+      "state": "debt",
+      "caseId": "sport__student__debt",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__debt/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__debt/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/",
+      "route": "/sport/",
+      "url": "/sport/",
+      "persona": "student",
+      "state": "fitness-error",
+      "caseId": "sport__student__fitness-error",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport__student__fitness-error/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport__student__fitness-error/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/",
+      "route": "/sport/fitness-test/",
+      "url": "/sport/fitness-test/",
+      "persona": "anon",
+      "state": null,
+      "caseId": "sport-fitness-test__anon",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.027329360780065006,
+          "files": {
+            "before": "images/sport-fitness-test__anon/desktop-light-en/before.png",
+            "after": "images/sport-fitness-test__anon/desktop-light-en/after.png",
+            "diff": "images/sport-fitness-test__anon/desktop-light-en/diff.png",
+            "preview": "images/sport-fitness-test__anon/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.014160973379569725,
+          "files": {
+            "before": "images/sport-fitness-test__anon/tablet-light-en/before.png",
+            "after": "images/sport-fitness-test__anon/tablet-light-en/after.png",
+            "diff": "images/sport-fitness-test__anon/tablet-light-en/diff.png",
+            "preview": "images/sport-fitness-test__anon/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.03860128812735448,
+          "files": {
+            "before": "images/sport-fitness-test__anon/mobile-light-en/before.png",
+            "after": "images/sport-fitness-test__anon/mobile-light-en/after.png",
+            "diff": "images/sport-fitness-test__anon/mobile-light-en/diff.png",
+            "preview": "images/sport-fitness-test__anon/mobile-light-en/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/",
+      "route": "/sport/fitness-test/",
+      "url": "/sport/fitness-test/",
+      "persona": "sport-admin",
+      "state": null,
+      "caseId": "sport-fitness-test__sport-admin",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.02723230408089563,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/desktop-light-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin/desktop-light-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/desktop-light-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.02920353316480077,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/desktop-light-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin/desktop-light-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/desktop-light-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.02782292042855423,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/desktop-dark-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin/desktop-dark-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/desktop-dark-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.029933339352353438,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/desktop-dark-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin/desktop-dark-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/desktop-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.01338785087038283,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/tablet-light-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin/tablet-light-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/tablet-light-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.016219398581853943,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/tablet-light-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin/tablet-light-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/tablet-light-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.01420518261649673,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/tablet-dark-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin/tablet-dark-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/tablet-dark-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.017222193468246987,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/tablet-dark-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin/tablet-dark-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/tablet-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.03491615020051039,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/mobile-light-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin/mobile-light-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/mobile-light-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.04142666180580872,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/mobile-light-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin/mobile-light-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/mobile-light-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.036416940089925874,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/mobile-dark-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin/mobile-dark-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/mobile-dark-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.043428727670433834,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin/mobile-dark-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin/mobile-dark-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin/mobile-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/",
+      "route": "/sport/fitness-test/",
+      "url": "/sport/fitness-test/",
+      "persona": "sport-admin-trainer",
+      "state": null,
+      "caseId": "sport-fitness-test__sport-admin-trainer",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.027373751053328517,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/desktop-light-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/desktop-light-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/desktop-light-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.02937056097267365,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/desktop-light-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/desktop-light-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/desktop-light-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.028001233899121222,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/desktop-dark-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/desktop-dark-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/desktop-dark-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.030117671843023955,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/desktop-dark-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/desktop-dark-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/desktop-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.01359056639580422,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/tablet-light-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/tablet-light-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/tablet-light-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.01645769715163121,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/tablet-light-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/tablet-light-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/tablet-light-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.014460733571416248,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/tablet-dark-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/tablet-dark-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/tablet-dark-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.017485292341666236,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/tablet-dark-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/tablet-dark-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/tablet-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.03434803742860615,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/mobile-light-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/mobile-light-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/mobile-light-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.041043869242921374,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/mobile-light-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/mobile-light-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/mobile-light-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.03585186535423502,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/mobile-dark-en/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/mobile-dark-en/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/mobile-dark-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.04304289707133309,
+          "files": {
+            "before": "images/sport-fitness-test__sport-admin-trainer/mobile-dark-ru/before.png",
+            "after": "images/sport-fitness-test__sport-admin-trainer/mobile-dark-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-admin-trainer/mobile-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-admin-trainer/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/",
+      "route": "/sport/fitness-test/",
+      "url": "/sport/fitness-test/",
+      "persona": "sport-trainer",
+      "state": null,
+      "caseId": "sport-fitness-test__sport-trainer",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.06295669315035513,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/desktop-light-en/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/desktop-light-en/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/desktop-light-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.06423573492235464,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/desktop-light-ru/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/desktop-light-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/desktop-light-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.0631989587095221,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/desktop-dark-en/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/desktop-dark-en/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/desktop-dark-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.06456527627302275,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/desktop-dark-ru/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/desktop-dark-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/desktop-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.0441941410900057,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/tablet-light-en/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/tablet-light-en/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/tablet-light-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.04603259838172628,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/tablet-light-ru/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/tablet-light-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/tablet-light-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.04451223194106585,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/tablet-dark-en/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/tablet-dark-en/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/tablet-dark-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.04646175146213964,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/tablet-dark-ru/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/tablet-dark-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/tablet-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.057783448778709445,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/mobile-light-en/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/mobile-light-en/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/mobile-light-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.08393182646737149,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/mobile-light-ru/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/mobile-light-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/mobile-light-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.058059910074128085,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/mobile-dark-en/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/mobile-dark-en/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/mobile-dark-en/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.0845880422894641,
+          "files": {
+            "before": "images/sport-fitness-test__sport-trainer/mobile-dark-ru/before.png",
+            "after": "images/sport-fitness-test__sport-trainer/mobile-dark-ru/after.png",
+            "diff": "images/sport-fitness-test__sport-trainer/mobile-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test__sport-trainer/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/ (standalone)",
+      "route": "/sport/fitness-test/",
+      "url": "/sport/fitness-test/",
+      "persona": "sport-admin",
+      "state": null,
+      "caseId": "sport-fitness-test-standalone__sport-admin",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.02723230408089563,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/desktop-light-en/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/desktop-light-en/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/desktop-light-en/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.02920353316480077,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/desktop-light-ru/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/desktop-light-ru/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/desktop-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.02782292042855423,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/desktop-dark-en/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/desktop-dark-en/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/desktop-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.029933339352353438,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/desktop-dark-ru/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/desktop-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/desktop-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.01338785087038283,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/tablet-light-en/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/tablet-light-en/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/tablet-light-en/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.016219398581853943,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/tablet-light-ru/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/tablet-light-ru/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/tablet-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.01420518261649673,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/tablet-dark-en/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/tablet-dark-en/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/tablet-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.017222193468246987,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/tablet-dark-ru/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/tablet-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/tablet-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.03491615020051039,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/mobile-light-en/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/mobile-light-en/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/mobile-light-en/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.04142666180580872,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/mobile-light-ru/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/mobile-light-ru/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/mobile-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.036416940089925874,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/mobile-dark-en/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/mobile-dark-en/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/mobile-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.043428727670433834,
+          "files": {
+            "before": "images/sport-fitness-test-standalone__sport-admin/mobile-dark-ru/before.png",
+            "after": "images/sport-fitness-test-standalone__sport-admin/mobile-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-standalone__sport-admin/mobile-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-standalone__sport-admin/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/ (standalone)",
+      "route": "/sport/fitness-test/",
+      "url": "/sport/fitness-test/",
+      "persona": "sport-admin",
+      "state": "added-student",
+      "caseId": "sport-fitness-test-standalone__sport-admin__added-student",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__added-student/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__added-student/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/ (standalone)",
+      "route": "/sport/fitness-test/",
+      "url": "/sport/fitness-test/",
+      "persona": "sport-admin",
+      "state": "created",
+      "caseId": "sport-fitness-test-standalone__sport-admin__created",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-standalone__sport-admin__created/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-standalone__sport-admin__created/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin",
+      "state": null,
+      "caseId": "sport-fitness-test-701__sport-admin",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.606636524822695,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/desktop-light-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/desktop-light-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/desktop-light-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.6072697990543735,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/desktop-light-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/desktop-light-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/desktop-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.6260859929078014,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/desktop-dark-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/desktop-dark-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/desktop-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.6274151891252955,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/desktop-dark-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/desktop-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/desktop-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.5349916380654585,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/tablet-light-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/tablet-light-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/tablet-light-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.536066303408195,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/tablet-light-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/tablet-light-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/tablet-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.5885959042453136,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/tablet-dark-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/tablet-dark-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/tablet-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.5903268812296927,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/tablet-dark-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/tablet-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/tablet-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.6143218261949509,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/mobile-light-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/mobile-light-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/mobile-light-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.6170068251508457,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/mobile-light-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/mobile-light-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/mobile-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.6182883269038434,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/mobile-dark-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/mobile-dark-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/mobile-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.6224757382922835,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin/mobile-dark-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin/mobile-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin/mobile-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin",
+      "state": "filtered",
+      "caseId": "sport-fitness-test-701__sport-admin__filtered",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__filtered/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__filtered/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin",
+      "state": "invalid-number",
+      "caseId": "sport-fitness-test-701__sport-admin__invalid-number",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__invalid-number/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__invalid-number/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin",
+      "state": "missing-results",
+      "caseId": "sport-fitness-test-701__sport-admin__missing-results",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__missing-results/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__missing-results/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin",
+      "state": "results",
+      "caseId": "sport-fitness-test-701__sport-admin__results",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__results/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__results/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin",
+      "state": "save-error",
+      "caseId": "sport-fitness-test-701__sport-admin__save-error",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__save-error/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__save-error/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin",
+      "state": "scrolled",
+      "caseId": "sport-fitness-test-701__sport-admin__scrolled",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__scrolled/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__scrolled/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin",
+      "state": "select-keyboard",
+      "caseId": "sport-fitness-test-701__sport-admin__select-keyboard",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__select-keyboard/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__select-keyboard/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin",
+      "state": "suggestions",
+      "caseId": "sport-fitness-test-701__sport-admin__suggestions",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin__suggestions/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin__suggestions/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin-trainer",
+      "state": null,
+      "caseId": "sport-fitness-test-701__sport-admin-trainer",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.6066920803782506,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/desktop-light-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/desktop-light-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/desktop-light-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.6073354018912529,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/desktop-light-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/desktop-light-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/desktop-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.6261560283687944,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/desktop-dark-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/desktop-dark-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/desktop-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.6274875886524822,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/desktop-dark-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/desktop-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/desktop-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.535088260296178,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/tablet-light-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/tablet-light-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/tablet-light-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.5361798859240939,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/tablet-light-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/tablet-light-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/tablet-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.5887177099297844,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/tablet-dark-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/tablet-dark-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/tablet-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.5904522845504137,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/tablet-dark-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/tablet-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/tablet-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.6141163023289041,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/mobile-light-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/mobile-light-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/mobile-light-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.6168683438293383,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/mobile-light-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/mobile-light-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/mobile-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.6180839020959038,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/mobile-dark-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/mobile-dark-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/mobile-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.6223361579126688,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-admin-trainer/mobile-dark-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-admin-trainer/mobile-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-admin-trainer/mobile-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin-trainer",
+      "state": "filtered",
+      "caseId": "sport-fitness-test-701__sport-admin-trainer__filtered",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__filtered/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__filtered/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin-trainer",
+      "state": "invalid-number",
+      "caseId": "sport-fitness-test-701__sport-admin-trainer__invalid-number",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__invalid-number/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin-trainer",
+      "state": "missing-results",
+      "caseId": "sport-fitness-test-701__sport-admin-trainer__missing-results",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__missing-results/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin-trainer",
+      "state": "results",
+      "caseId": "sport-fitness-test-701__sport-admin-trainer__results",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__results/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__results/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin-trainer",
+      "state": "save-error",
+      "caseId": "sport-fitness-test-701__sport-admin-trainer__save-error",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__save-error/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__save-error/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin-trainer",
+      "state": "scrolled",
+      "caseId": "sport-fitness-test-701__sport-admin-trainer__scrolled",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__scrolled/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin-trainer",
+      "state": "select-keyboard",
+      "caseId": "sport-fitness-test-701__sport-admin-trainer__select-keyboard",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__select-keyboard/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-admin-trainer",
+      "state": "suggestions",
+      "caseId": "sport-fitness-test-701__sport-admin-trainer__suggestions",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/desktop-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/desktop-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/desktop-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/desktop-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/tablet-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/tablet-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/tablet-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/tablet-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/mobile-light-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/mobile-light-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/mobile-dark-en/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "added",
+          "diffRatio": 1,
+          "files": {
+            "before": null,
+            "after": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/mobile-dark-ru/after.png",
+            "diff": null,
+            "preview": "images/sport-fitness-test-701__sport-admin-trainer__suggestions/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/fitness-test/701",
+      "route": "/sport/fitness-test/$sessionId",
+      "url": "/sport/fitness-test/701",
+      "persona": "sport-trainer",
+      "state": null,
+      "caseId": "sport-fitness-test-701__sport-trainer",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.06295669315035513,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/desktop-light-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/desktop-light-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/desktop-light-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.06423573492235464,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/desktop-light-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/desktop-light-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/desktop-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.0631989587095221,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/desktop-dark-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/desktop-dark-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/desktop-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.06456527627302275,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/desktop-dark-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/desktop-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/desktop-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.0441941410900057,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/tablet-light-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/tablet-light-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/tablet-light-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.04603259838172628,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/tablet-light-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/tablet-light-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/tablet-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.04451223194106585,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/tablet-dark-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/tablet-dark-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/tablet-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.04646175146213964,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/tablet-dark-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/tablet-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/tablet-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.057783448778709445,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/mobile-light-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/mobile-light-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/mobile-light-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.08393182646737149,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/mobile-light-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/mobile-light-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/mobile-light-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.058059910074128085,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/mobile-dark-en/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/mobile-dark-en/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/mobile-dark-en/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.0845880422894641,
+          "files": {
+            "before": "images/sport-fitness-test-701__sport-trainer/mobile-dark-ru/before.png",
+            "after": "images/sport-fitness-test-701__sport-trainer/mobile-dark-ru/after.png",
+            "diff": "images/sport-fitness-test-701__sport-trainer/mobile-dark-ru/diff.png",
+            "preview": "images/sport-fitness-test-701__sport-trainer/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/history",
+      "route": "/sport/history",
+      "url": "/sport/history",
+      "persona": "student",
+      "state": null,
+      "caseId": "sport-history__student",
+      "items": [
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0004809351276742581,
+          "files": {
+            "before": "images/sport-history__student/desktop-light-ru/before.png",
+            "after": "images/sport-history__student/desktop-light-ru/after.png",
+            "diff": "images/sport-history__student/desktop-light-ru/diff.png",
+            "preview": "images/sport-history__student/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.0005319760754543363,
+          "files": {
+            "before": "images/sport-history__student/desktop-dark-ru/before.png",
+            "after": "images/sport-history__student/desktop-dark-ru/after.png",
+            "diff": "images/sport-history__student/desktop-dark-ru/diff.png",
+            "preview": "images/sport-history__student/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0007213653537601573,
+          "files": {
+            "before": "images/sport-history__student/tablet-light-ru/before.png",
+            "after": "images/sport-history__student/tablet-light-ru/after.png",
+            "diff": "images/sport-history__student/tablet-light-ru/diff.png",
+            "preview": "images/sport-history__student/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.0007979228128288736,
+          "files": {
+            "before": "images/sport-history__student/tablet-dark-ru/before.png",
+            "after": "images/sport-history__student/tablet-dark-ru/after.png",
+            "diff": "images/sport-history__student/tablet-dark-ru/diff.png",
+            "preview": "images/sport-history__student/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0012209143169997262,
+          "files": {
+            "before": "images/sport-history__student/mobile-light-ru/before.png",
+            "after": "images/sport-history__student/mobile-light-ru/after.png",
+            "diff": "images/sport-history__student/mobile-light-ru/diff.png",
+            "preview": "images/sport-history__student/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.0013504881832283968,
+          "files": {
+            "before": "images/sport-history__student/mobile-dark-ru/before.png",
+            "after": "images/sport-history__student/mobile-dark-ru/after.png",
+            "diff": "images/sport-history__student/mobile-dark-ru/diff.png",
+            "preview": "images/sport-history__student/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/sport/info",
+      "route": "/sport/info",
+      "url": "/sport/info",
+      "persona": "admin",
+      "state": null,
+      "caseId": "sport-info__admin",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.00025478667269712046,
+          "files": {
+            "before": "images/sport-info__admin/desktop-light-en/before.png",
+            "after": "images/sport-info__admin/desktop-light-en/after.png",
+            "diff": "images/sport-info__admin/desktop-light-en/diff.png",
+            "preview": "images/sport-info__admin/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0002949418523189015,
+          "files": {
+            "before": "images/sport-info__admin/desktop-light-ru/before.png",
+            "after": "images/sport-info__admin/desktop-light-ru/after.png",
+            "diff": "images/sport-info__admin/desktop-light-ru/diff.png",
+            "preview": "images/sport-info__admin/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.0002941730740238203,
+          "files": {
+            "before": "images/sport-info__admin/desktop-dark-en/before.png",
+            "after": "images/sport-info__admin/desktop-dark-en/after.png",
+            "diff": "images/sport-info__admin/desktop-dark-en/diff.png",
+            "preview": "images/sport-info__admin/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.0003224394003082528,
+          "files": {
+            "before": "images/sport-info__admin/desktop-dark-ru/before.png",
+            "after": "images/sport-info__admin/desktop-dark-ru/after.png",
+            "diff": "images/sport-info__admin/desktop-dark-ru/diff.png",
+            "preview": "images/sport-info__admin/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.00044195831993075116,
+          "files": {
+            "before": "images/sport-info__admin/tablet-light-en/before.png",
+            "after": "images/sport-info__admin/tablet-light-en/after.png",
+            "diff": "images/sport-info__admin/tablet-light-en/diff.png",
+            "preview": "images/sport-info__admin/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0005117486557866169,
+          "files": {
+            "before": "images/sport-info__admin/tablet-light-ru/before.png",
+            "after": "images/sport-info__admin/tablet-light-ru/after.png",
+            "diff": "images/sport-info__admin/tablet-light-ru/diff.png",
+            "preview": "images/sport-info__admin/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.0005102787998608747,
+          "files": {
+            "before": "images/sport-info__admin/tablet-dark-en/before.png",
+            "after": "images/sport-info__admin/tablet-dark-en/after.png",
+            "diff": "images/sport-info__admin/tablet-dark-en/diff.png",
+            "preview": "images/sport-info__admin/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.000559430874753085,
+          "files": {
+            "before": "images/sport-info__admin/tablet-dark-ru/before.png",
+            "after": "images/sport-info__admin/tablet-dark-ru/after.png",
+            "diff": "images/sport-info__admin/tablet-dark-ru/diff.png",
+            "preview": "images/sport-info__admin/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.00018937373306305346,
+          "files": {
+            "before": "images/sport-info__admin/mobile-light-en/before.png",
+            "after": "images/sport-info__admin/mobile-light-en/after.png",
+            "diff": "images/sport-info__admin/mobile-light-en/diff.png",
+            "preview": "images/sport-info__admin/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0001482905982905983,
+          "files": {
+            "before": "images/sport-info__admin/mobile-light-ru/before.png",
+            "after": "images/sport-info__admin/mobile-light-ru/after.png",
+            "diff": "images/sport-info__admin/mobile-light-ru/diff.png",
+            "preview": "images/sport-info__admin/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.00019115189018101638,
+          "files": {
+            "before": "images/sport-info__admin/mobile-dark-en/before.png",
+            "after": "images/sport-info__admin/mobile-dark-en/after.png",
+            "diff": "images/sport-info__admin/mobile-dark-en/diff.png",
+            "preview": "images/sport-info__admin/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.00015042735042735043,
+          "files": {
+            "before": "images/sport-info__admin/mobile-dark-ru/before.png",
+            "after": "images/sport-info__admin/mobile-dark-ru/after.png",
+            "diff": "images/sport-info__admin/mobile-dark-ru/diff.png",
+            "preview": "images/sport-info__admin/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "problems": {
+    "head": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-en",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ],
+    "base": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-light-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ]
+  }
+}
