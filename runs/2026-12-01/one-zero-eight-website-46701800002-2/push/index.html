@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual diff 59abaf6 → 121e2f1</title>
+<style>
+  :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+  body { margin: 0; padding: 24px; max-width: 1800px; margin-inline: auto; }
+  h1 { font-size: 22px; margin: 0 0 8px; }
+  .muted { opacity: .7; }
+  .problems { border: 1px solid #f5a524; border-radius: 8px; padding: 8px 16px; margin: 16px 0; }
+  .group { border-top: 1px solid #8884; padding: 16px 0; }
+  .group h2 { font-size: 18px; margin: 0 0 8px; }
+  .item { margin: 12px 0 24px; }
+  .item-header { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+  .badge { font-size: 12px; padding: 2px 8px; border-radius: 99px; background: #8883; }
+  .badge.changed { background: #f5a52455; } .badge.added { background: #17c96455; } .badge.removed { background: #f3126055; }
+  .modes button { font: inherit; font-size: 13px; padding: 4px 10px; border-radius: 6px; border: 1px solid #8886; background: none; cursor: pointer; }
+  .modes button.active { background: #7c3aed; color: white; border-color: #7c3aed; }
+  .view { display: none; } .view.active { display: block; }
+  .side-by-side.active { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
+  img { max-width: 100%; border: 1px solid #8884; display: block; }
+  .slider { position: relative; width: fit-content; max-width: 100%; }
+  .slider .top { position: absolute; inset: 0; overflow: hidden; clip-path: inset(0 50% 0 0); }
+  .slider input { width: 100%; }
+  .filters { position: sticky; top: 0; padding: 8px 0; background: Canvas; z-index: 1; display: flex; gap: 8px; flex-wrap: wrap; }
+  .filters input { font: inherit; padding: 4px 8px; min-width: 280px; }
+</style>
+</head>
+<body>
+<h1>Visual diff</h1>
+<p class="muted" id="summary"></p>
+<div id="problems"></div>
+<div class="filters"><input id="filter" placeholder="Filter by page, persona or variant…"></div>
+<div id="groups"></div>
+<script>
+const manifest = {"kind":"push","base":{"sha":"59abaf65971a5d4bd5be295ae1050c0abd39be64","label":"previous state of the branch"},"head":{"sha":"121e2f1775388d5b16f67715f94ec8748bebe579"},"counts":{"changed":17,"added":0,"removed":0,"unchanged":1497},"groups":[{"page":"/clubs/chess","route":"/clubs/$slug/","url":"/clubs/chess","persona":"admin","state":null,"caseId":"clubs-chess__admin","items":[{"variant":"mobile-light-en","status":"changed","diffRatio":0.060737579927984724,"files":{"before":"images/clubs-chess__admin/mobile-light-en/before.png","after":"images/clubs-chess__admin/mobile-light-en/after.png","diff":"images/clubs-chess__admin/mobile-light-en/diff.png","preview":"images/clubs-chess__admin/mobile-light-en/preview.webp"}},{"variant":"mobile-light-ru","status":"changed","diffRatio":0.04937531234382809,"files":{"before":"images/clubs-chess__admin/mobile-light-ru/before.png","after":"images/clubs-chess__admin/mobile-light-ru/after.png","diff":"images/clubs-chess__admin/mobile-light-ru/diff.png","preview":"images/clubs-chess__admin/mobile-light-ru/preview.webp"}},{"variant":"mobile-dark-en","status":"changed","diffRatio":0.06892194928176937,"files":{"before":"images/clubs-chess__admin/mobile-dark-en/before.png","after":"images/clubs-chess__admin/mobile-dark-en/after.png","diff":"images/clubs-chess__admin/mobile-dark-en/diff.png","preview":"images/clubs-chess__admin/mobile-dark-en/preview.webp"}},{"variant":"mobile-dark-ru","status":"changed","diffRatio":0.058723202501313444,"files":{"before":"images/clubs-chess__admin/mobile-dark-ru/before.png","after":"images/clubs-chess__admin/mobile-dark-ru/after.png","diff":"images/clubs-chess__admin/mobile-dark-ru/diff.png","preview":"images/clubs-chess__admin/mobile-dark-ru/preview.webp"}}]},{"page":"/clubs/chess","route":"/clubs/$slug/","url":"/clubs/chess","persona":"anon","state":null,"caseId":"clubs-chess__anon","items":[{"variant":"mobile-light-en","status":"changed","diffRatio":0.044758922163502315,"files":{"before":"images/clubs-chess__anon/mobile-light-en/before.png","after":"images/clubs-chess__anon/mobile-light-en/after.png","diff":"images/clubs-chess__anon/mobile-light-en/diff.png","preview":"images/clubs-chess__anon/mobile-light-en/preview.webp"}},{"variant":"mobile-light-ru","status":"changed","diffRatio":0.0450919969698137,"files":{"before":"images/clubs-chess__anon/mobile-light-ru/before.png","after":"images/clubs-chess__anon/mobile-light-ru/after.png","diff":"images/clubs-chess__anon/mobile-light-ru/diff.png","preview":"images/clubs-chess__anon/mobile-light-ru/preview.webp"}},{"variant":"mobile-dark-en","status":"changed","diffRatio":0.053716970052847916,"files":{"before":"images/clubs-chess__anon/mobile-dark-en/before.png","after":"images/clubs-chess__anon/mobile-dark-en/after.png","diff":"images/clubs-chess__anon/mobile-dark-en/diff.png","preview":"images/clubs-chess__anon/mobile-dark-en/preview.webp"}},{"variant":"mobile-dark-ru","status":"changed","diffRatio":0.054054158160317396,"files":{"before":"images/clubs-chess__anon/mobile-dark-ru/before.png","after":"images/clubs-chess__anon/mobile-dark-ru/after.png","diff":"images/clubs-chess__anon/mobile-dark-ru/diff.png","preview":"images/clubs-chess__anon/mobile-dark-ru/preview.webp"}}]},{"page":"/clubs/chess","route":"/clubs/$slug/","url":"/clubs/chess","persona":"clubs-leader","state":null,"caseId":"clubs-chess__clubs-leader","items":[{"variant":"mobile-light-en","status":"changed","diffRatio":0.06835078136853284,"files":{"before":"images/clubs-chess__clubs-leader/mobile-light-en/before.png","after":"images/clubs-chess__clubs-leader/mobile-light-en/after.png","diff":"images/clubs-chess__clubs-leader/mobile-light-en/diff.png","preview":"images/clubs-chess__clubs-leader/mobile-light-en/preview.webp"}},{"variant":"mobile-light-ru","status":"changed","diffRatio":0.04276032974257826,"files":{"before":"images/clubs-chess__clubs-leader/mobile-light-ru/before.png","after":"images/clubs-chess__clubs-leader/mobile-light-ru/after.png","diff":"images/clubs-chess__clubs-leader/mobile-light-ru/diff.png","preview":"images/clubs-chess__clubs-leader/mobile-light-ru/preview.webp"}},{"variant":"mobile-dark-en","status":"changed","diffRatio":0.07668158600111263,"files":{"before":"images/clubs-chess__clubs-leader/mobile-dark-en/before.png","after":"images/clubs-chess__clubs-leader/mobile-dark-en/after.png","diff":"images/clubs-chess__clubs-leader/mobile-dark-en/diff.png","preview":"images/clubs-chess__clubs-leader/mobile-dark-en/preview.webp"}},{"variant":"mobile-dark-ru","status":"changed","diffRatio":0.04363146715217721,"files":{"before":"images/clubs-chess__clubs-leader/mobile-dark-ru/before.png","after":"images/clubs-chess__clubs-leader/mobile-dark-ru/after.png","diff":"images/clubs-chess__clubs-leader/mobile-dark-ru/diff.png","preview":"images/clubs-chess__clubs-leader/mobile-dark-ru/preview.webp"}}]},{"page":"/clubs/chess","route":"/clubs/$slug/","url":"/clubs/chess","persona":"student","state":null,"caseId":"clubs-chess__student","items":[{"variant":"mobile-light-en","status":"changed","diffRatio":0.04485022032191843,"files":{"before":"images/clubs-chess__student/mobile-light-en/before.png","after":"images/clubs-chess__student/mobile-light-en/after.png","diff":"images/clubs-chess__student/mobile-light-en/diff.png","preview":"images/clubs-chess__student/mobile-light-en/preview.webp"}},{"variant":"mobile-light-ru","status":"changed","diffRatio":0.04591979497639875,"files":{"before":"images/clubs-chess__student/mobile-light-ru/before.png","after":"images/clubs-chess__student/mobile-light-ru/after.png","diff":"images/clubs-chess__student/mobile-light-ru/diff.png","preview":"images/clubs-chess__student/mobile-light-ru/preview.webp"}},{"variant":"mobile-dark-en","status":"changed","diffRatio":0.053826540618993446,"files":{"before":"images/clubs-chess__student/mobile-dark-en/before.png","after":"images/clubs-chess__student/mobile-dark-en/after.png","diff":"images/clubs-chess__student/mobile-dark-en/diff.png","preview":"images/clubs-chess__student/mobile-dark-en/preview.webp"}},{"variant":"mobile-dark-ru","status":"changed","diffRatio":0.05504648334837014,"files":{"before":"images/clubs-chess__student/mobile-dark-ru/before.png","after":"images/clubs-chess__student/mobile-dark-ru/after.png","diff":"images/clubs-chess__student/mobile-dark-ru/diff.png","preview":"images/clubs-chess__student/mobile-dark-ru/preview.webp"}}]},{"page":"/music-room/","route":"/music-room/","url":"/music-room/","persona":"anon","state":null,"caseId":"music-room__anon","items":[{"variant":"tablet-dark-en","status":"changed","diffRatio":0.0035896210846529707,"files":{"before":"images/music-room__anon/tablet-dark-en/before.png","after":"images/music-room__anon/tablet-dark-en/after.png","diff":"images/music-room__anon/tablet-dark-en/diff.png","preview":"images/music-room__anon/tablet-dark-en/preview.webp"}}]}],"problems":{"head":[{"caseId":"music-room-instructions__anon","variant":"mobile-dark-en","page":"/music-room/instructions","persona":"anon","messages":["The page kept changing: consecutive screenshots differ"]},{"caseId":"music-room-instructions__anon","variant":"mobile-dark-ru","page":"/music-room/instructions","persona":"anon","messages":["The page kept changing: consecutive screenshots differ"]}],"base":[]}};
+const el = (tag, attrs = {}, ...children) => {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+  node.append(...children);
+  return node;
+};
+const image = (src) => el("img", { src, loading: "lazy" });
+const c = manifest.counts;
+document.getElementById("summary").textContent =
+  `${manifest.base.sha.slice(0, 7)} (${manifest.base.label}) → ${manifest.head.sha.slice(0, 7)} · ` +
+  `${c.changed} changed · ${c.added} added · ${c.removed} removed · ${c.unchanged} unchanged`;
+
+const problems = [...manifest.problems.head.map((p) => ["head", p]), ...manifest.problems.base.map((p) => ["base", p])];
+if (problems.length > 0) {
+  const list = el("ul");
+  for (const [side, p] of problems) {
+    list.append(el("li", {}, `[${side}] ${p.page} · ${p.persona} · ${p.variant}: ${p.messages.join("; ")}`));
+  }
+  document.getElementById("problems").append(el("div", { class: "problems" }, el("strong", {}, "Problems while taking screenshots"), list));
+}
+
+function itemView(item) {
+  const views = {};
+  const modes = el("div", { class: "modes" });
+  const content = el("div");
+  const addMode = (name, view) => {
+    views[name] = view;
+    view.classList.add("view");
+    content.append(view);
+    const button = el("button", { type: "button" }, name);
+    button.addEventListener("click", () => {
+      for (const [other, otherView] of Object.entries(views)) otherView.classList.toggle("active", other === name);
+      for (const other of modes.children) other.classList.toggle("active", other === button);
+    });
+    modes.append(button);
+  };
+  if (item.status === "changed") {
+    addMode("Side by side", el("div", { class: "side-by-side" }, image(item.files.before), image(item.files.after)));
+    const range = el("input", { type: "range", min: "0", max: "100", value: "50" });
+    const top = el("div", { class: "top" }, image(item.files.after));
+    range.addEventListener("input", () => { top.style.clipPath = `inset(0 ${100 - range.value}% 0 0)`; });
+    addMode("Slider", el("div", {}, el("div", { class: "slider" }, image(item.files.before), top), range));
+    addMode("Difference", el("div", {}, image(item.files.diff)));
+    addMode("Before", el("div", {}, image(item.files.before)));
+    addMode("After", el("div", {}, image(item.files.after)));
+  } else {
+    addMode(item.status === "added" ? "New" : "Removed", el("div", {}, image(item.files.after ?? item.files.before)));
+  }
+  modes.firstChild.click();
+  const ratio = item.status === "changed" ? ` · ${(item.diffRatio * 100).toFixed(2)}% of pixels` : "";
+  return el("div", { class: "item", id: item.anchor },
+    el("div", { class: "item-header" },
+      el("strong", {}, item.variant),
+      el("span", { class: `badge ${item.status}` }, item.status + ratio),
+      modes),
+    content);
+}
+
+const container = document.getElementById("groups");
+for (const group of manifest.groups) {
+  const title = [group.page, group.persona, group.state].filter(Boolean).join(" · ");
+  const section = el("section", { class: "group", id: group.caseId, "data-search": `${title} ${group.items.map((i) => i.variant).join(" ")}`.toLowerCase() },
+    el("h2", {}, title));
+  for (const item of group.items) section.append(itemView({ ...item, anchor: `${group.caseId}--${item.variant}` }));
+  container.append(section);
+}
+document.getElementById("filter").addEventListener("input", (event) => {
+  const words = event.target.value.toLowerCase().split(/\s+/).filter(Boolean);
+  for (const section of container.children) {
+    section.hidden = !words.every((word) => section.dataset.search.includes(word));
+  }
+});
+if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script>
+</body>
+</html>
