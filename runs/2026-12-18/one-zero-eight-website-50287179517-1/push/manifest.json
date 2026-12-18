@@ -1,0 +1,183 @@
+{
+  "kind": "push",
+  "base": {
+    "sha": "8a61ea8aa0800357697952d76f89084c7070edd5",
+    "label": "previous state of the branch"
+  },
+  "head": {
+    "sha": "20a8b68a33196f4bee9e2a2adc3e3fc6d5f8e3ec"
+  },
+  "counts": {
+    "changed": 12,
+    "added": 0,
+    "removed": 0,
+    "unchanged": 1958
+  },
+  "groups": [
+    {
+      "page": "/extension",
+      "route": "/extension",
+      "url": "/extension",
+      "persona": "anon",
+      "state": null,
+      "caseId": "extension__anon",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.21847130344236187,
+          "files": {
+            "before": "images/extension__anon/desktop-light-en/before.png",
+            "after": "images/extension__anon/desktop-light-en/after.png",
+            "diff": "images/extension__anon/desktop-light-en/diff.png",
+            "preview": "images/extension__anon/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.23262686387686388,
+          "files": {
+            "before": "images/extension__anon/desktop-light-ru/before.png",
+            "after": "images/extension__anon/desktop-light-ru/after.png",
+            "diff": "images/extension__anon/desktop-light-ru/diff.png",
+            "preview": "images/extension__anon/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.21843072399852995,
+          "files": {
+            "before": "images/extension__anon/desktop-dark-en/before.png",
+            "after": "images/extension__anon/desktop-dark-en/after.png",
+            "diff": "images/extension__anon/desktop-dark-en/diff.png",
+            "preview": "images/extension__anon/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.23265241702741704,
+          "files": {
+            "before": "images/extension__anon/desktop-dark-ru/before.png",
+            "after": "images/extension__anon/desktop-dark-ru/after.png",
+            "diff": "images/extension__anon/desktop-dark-ru/diff.png",
+            "preview": "images/extension__anon/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.3033877216253043,
+          "files": {
+            "before": "images/extension__anon/tablet-light-en/before.png",
+            "after": "images/extension__anon/tablet-light-en/after.png",
+            "diff": "images/extension__anon/tablet-light-en/diff.png",
+            "preview": "images/extension__anon/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.2875485186899214,
+          "files": {
+            "before": "images/extension__anon/tablet-light-ru/before.png",
+            "after": "images/extension__anon/tablet-light-ru/after.png",
+            "diff": "images/extension__anon/tablet-light-ru/diff.png",
+            "preview": "images/extension__anon/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.29808613698486036,
+          "files": {
+            "before": "images/extension__anon/tablet-dark-en/before.png",
+            "after": "images/extension__anon/tablet-dark-en/after.png",
+            "diff": "images/extension__anon/tablet-dark-en/diff.png",
+            "preview": "images/extension__anon/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.28249369315463807,
+          "files": {
+            "before": "images/extension__anon/tablet-dark-ru/before.png",
+            "after": "images/extension__anon/tablet-dark-ru/after.png",
+            "diff": "images/extension__anon/tablet-dark-ru/diff.png",
+            "preview": "images/extension__anon/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.32151796713988,
+          "files": {
+            "before": "images/extension__anon/mobile-light-en/before.png",
+            "after": "images/extension__anon/mobile-light-en/after.png",
+            "diff": "images/extension__anon/mobile-light-en/diff.png",
+            "preview": "images/extension__anon/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.30259551742441476,
+          "files": {
+            "before": "images/extension__anon/mobile-light-ru/before.png",
+            "after": "images/extension__anon/mobile-light-ru/after.png",
+            "diff": "images/extension__anon/mobile-light-ru/diff.png",
+            "preview": "images/extension__anon/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.30893809079709394,
+          "files": {
+            "before": "images/extension__anon/mobile-dark-en/before.png",
+            "after": "images/extension__anon/mobile-dark-en/after.png",
+            "diff": "images/extension__anon/mobile-dark-en/diff.png",
+            "preview": "images/extension__anon/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.2907012013475892,
+          "files": {
+            "before": "images/extension__anon/mobile-dark-ru/before.png",
+            "after": "images/extension__anon/mobile-dark-ru/after.png",
+            "diff": "images/extension__anon/mobile-dark-ru/diff.png",
+            "preview": "images/extension__anon/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "problems": {
+    "head": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-en",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ],
+    "base": []
+  }
+}
