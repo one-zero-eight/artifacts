@@ -1,0 +1,223 @@
+{
+  "kind": "push",
+  "base": {
+    "sha": "e1af2b6a389f3a264d809e0538f64c6d88053c14",
+    "label": "previous state of the branch"
+  },
+  "head": {
+    "sha": "094c70620b86d5f26471181bc377039abdd533c8"
+  },
+  "counts": {
+    "changed": 13,
+    "added": 0,
+    "removed": 0,
+    "unchanged": 1957
+  },
+  "groups": [
+    {
+      "page": "/board-games/",
+      "route": "/board-games/",
+      "url": "/board-games/",
+      "persona": "student",
+      "state": null,
+      "caseId": "board-games__student",
+      "items": [
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 7.256472773714153e-7,
+          "files": {
+            "before": "images/board-games__student/desktop-dark-en/before.png",
+            "after": "images/board-games__student/desktop-dark-en/after.png",
+            "diff": "images/board-games__student/desktop-dark-en/diff.png",
+            "preview": "images/board-games__student/desktop-dark-en/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/extension",
+      "route": "/extension",
+      "url": "/extension",
+      "persona": "anon",
+      "state": null,
+      "caseId": "extension__anon",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.34322522522522525,
+          "files": {
+            "before": "images/extension__anon/desktop-light-en/before.png",
+            "after": "images/extension__anon/desktop-light-en/after.png",
+            "diff": "images/extension__anon/desktop-light-en/diff.png",
+            "preview": "images/extension__anon/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.3831832225719949,
+          "files": {
+            "before": "images/extension__anon/desktop-light-ru/before.png",
+            "after": "images/extension__anon/desktop-light-ru/after.png",
+            "diff": "images/extension__anon/desktop-light-ru/diff.png",
+            "preview": "images/extension__anon/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.21645345345345346,
+          "files": {
+            "before": "images/extension__anon/desktop-dark-en/before.png",
+            "after": "images/extension__anon/desktop-dark-en/after.png",
+            "diff": "images/extension__anon/desktop-dark-en/diff.png",
+            "preview": "images/extension__anon/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.24955331118106563,
+          "files": {
+            "before": "images/extension__anon/desktop-dark-ru/before.png",
+            "after": "images/extension__anon/desktop-dark-ru/after.png",
+            "diff": "images/extension__anon/desktop-dark-ru/diff.png",
+            "preview": "images/extension__anon/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.43045034560586826,
+          "files": {
+            "before": "images/extension__anon/tablet-light-en/before.png",
+            "after": "images/extension__anon/tablet-light-en/after.png",
+            "diff": "images/extension__anon/tablet-light-en/diff.png",
+            "preview": "images/extension__anon/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.41968841593391953,
+          "files": {
+            "before": "images/extension__anon/tablet-light-ru/before.png",
+            "after": "images/extension__anon/tablet-light-ru/after.png",
+            "diff": "images/extension__anon/tablet-light-ru/diff.png",
+            "preview": "images/extension__anon/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.2528239173367189,
+          "files": {
+            "before": "images/extension__anon/tablet-dark-en/before.png",
+            "after": "images/extension__anon/tablet-dark-en/after.png",
+            "diff": "images/extension__anon/tablet-dark-en/diff.png",
+            "preview": "images/extension__anon/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.25251632027711163,
+          "files": {
+            "before": "images/extension__anon/tablet-dark-ru/before.png",
+            "after": "images/extension__anon/tablet-dark-ru/after.png",
+            "diff": "images/extension__anon/tablet-dark-ru/diff.png",
+            "preview": "images/extension__anon/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.41068662058145805,
+          "files": {
+            "before": "images/extension__anon/mobile-light-en/before.png",
+            "after": "images/extension__anon/mobile-light-en/after.png",
+            "diff": "images/extension__anon/mobile-light-en/diff.png",
+            "preview": "images/extension__anon/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.4068927488282327,
+          "files": {
+            "before": "images/extension__anon/mobile-light-ru/before.png",
+            "after": "images/extension__anon/mobile-light-ru/after.png",
+            "diff": "images/extension__anon/mobile-light-ru/diff.png",
+            "preview": "images/extension__anon/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.390427513850076,
+          "files": {
+            "before": "images/extension__anon/mobile-dark-en/before.png",
+            "after": "images/extension__anon/mobile-dark-en/after.png",
+            "diff": "images/extension__anon/mobile-dark-en/diff.png",
+            "preview": "images/extension__anon/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.3852575590478816,
+          "files": {
+            "before": "images/extension__anon/mobile-dark-ru/before.png",
+            "after": "images/extension__anon/mobile-dark-ru/after.png",
+            "diff": "images/extension__anon/mobile-dark-ru/diff.png",
+            "preview": "images/extension__anon/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "problems": {
+    "head": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-light-en",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-light-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ],
+    "base": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ]
+  }
+}

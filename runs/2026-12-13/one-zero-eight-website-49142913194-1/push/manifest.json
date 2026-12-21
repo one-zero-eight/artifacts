@@ -1,0 +1,43 @@
+{
+  "kind": "push",
+  "base": {
+    "sha": "32884c1e9e3fea1a38e0da6e7d942677fbc50ef2",
+    "label": "previous state of the branch"
+  },
+  "head": {
+    "sha": "03ee2630fb40ab65f18fc178cf0b28b473bd446e"
+  },
+  "counts": {
+    "changed": 1,
+    "added": 0,
+    "removed": 0,
+    "unchanged": 1969
+  },
+  "groups": [
+    {
+      "page": "/music-room/",
+      "route": "/music-room/",
+      "url": "/music-room/",
+      "persona": "anon",
+      "state": null,
+      "caseId": "music-room__anon",
+      "items": [
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0034844360692350643,
+          "files": {
+            "before": "images/music-room__anon/desktop-light-ru/before.png",
+            "after": "images/music-room__anon/desktop-light-ru/after.png",
+            "diff": "images/music-room__anon/desktop-light-ru/diff.png",
+            "preview": "images/music-room__anon/desktop-light-ru/preview.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "problems": {
+    "head": [],
+    "base": []
+  }
+}
