@@ -1,0 +1,81 @@
+{
+  "kind": "push",
+  "base": {
+    "sha": "92901230725f2c72e5732b09ed40945d90d2b122",
+    "label": "previous state of the branch"
+  },
+  "head": {
+    "sha": "9c2cf1a55cffaeaf27ff7a5c126cee20e8c81e13"
+  },
+  "counts": {
+    "changed": 1,
+    "added": 0,
+    "removed": 0,
+    "unchanged": 1969
+  },
+  "groups": [
+    {
+      "page": "/music-room/",
+      "route": "/music-room/",
+      "url": "/music-room/",
+      "persona": "student",
+      "state": null,
+      "caseId": "music-room__student",
+      "items": [
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0034844360692350643,
+          "files": {
+            "before": "images/music-room__student/desktop-light-ru/before.png",
+            "after": "images/music-room__student/desktop-light-ru/after.png",
+            "diff": "images/music-room__student/desktop-light-ru/diff.png",
+            "preview": "images/music-room__student/desktop-light-ru/preview.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "problems": {
+    "head": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-en",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ],
+    "base": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-light-en",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-light-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ]
+  }
+}
