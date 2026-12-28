@@ -1,0 +1,278 @@
+{
+  "kind": "push",
+  "base": {
+    "sha": "59abaf65971a5d4bd5be295ae1050c0abd39be64",
+    "label": "previous state of the branch"
+  },
+  "head": {
+    "sha": "121e2f1775388d5b16f67715f94ec8748bebe579"
+  },
+  "counts": {
+    "changed": 17,
+    "added": 0,
+    "removed": 0,
+    "unchanged": 1497
+  },
+  "groups": [
+    {
+      "page": "/clubs/chess",
+      "route": "/clubs/$slug/",
+      "url": "/clubs/chess",
+      "persona": "admin",
+      "state": null,
+      "caseId": "clubs-chess__admin",
+      "items": [
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.060737579927984724,
+          "files": {
+            "before": "images/clubs-chess__admin/mobile-light-en/before.png",
+            "after": "images/clubs-chess__admin/mobile-light-en/after.png",
+            "diff": "images/clubs-chess__admin/mobile-light-en/diff.png",
+            "preview": "images/clubs-chess__admin/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.04937531234382809,
+          "files": {
+            "before": "images/clubs-chess__admin/mobile-light-ru/before.png",
+            "after": "images/clubs-chess__admin/mobile-light-ru/after.png",
+            "diff": "images/clubs-chess__admin/mobile-light-ru/diff.png",
+            "preview": "images/clubs-chess__admin/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.06892194928176937,
+          "files": {
+            "before": "images/clubs-chess__admin/mobile-dark-en/before.png",
+            "after": "images/clubs-chess__admin/mobile-dark-en/after.png",
+            "diff": "images/clubs-chess__admin/mobile-dark-en/diff.png",
+            "preview": "images/clubs-chess__admin/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.058723202501313444,
+          "files": {
+            "before": "images/clubs-chess__admin/mobile-dark-ru/before.png",
+            "after": "images/clubs-chess__admin/mobile-dark-ru/after.png",
+            "diff": "images/clubs-chess__admin/mobile-dark-ru/diff.png",
+            "preview": "images/clubs-chess__admin/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/clubs/chess",
+      "route": "/clubs/$slug/",
+      "url": "/clubs/chess",
+      "persona": "anon",
+      "state": null,
+      "caseId": "clubs-chess__anon",
+      "items": [
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.044758922163502315,
+          "files": {
+            "before": "images/clubs-chess__anon/mobile-light-en/before.png",
+            "after": "images/clubs-chess__anon/mobile-light-en/after.png",
+            "diff": "images/clubs-chess__anon/mobile-light-en/diff.png",
+            "preview": "images/clubs-chess__anon/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0450919969698137,
+          "files": {
+            "before": "images/clubs-chess__anon/mobile-light-ru/before.png",
+            "after": "images/clubs-chess__anon/mobile-light-ru/after.png",
+            "diff": "images/clubs-chess__anon/mobile-light-ru/diff.png",
+            "preview": "images/clubs-chess__anon/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.053716970052847916,
+          "files": {
+            "before": "images/clubs-chess__anon/mobile-dark-en/before.png",
+            "after": "images/clubs-chess__anon/mobile-dark-en/after.png",
+            "diff": "images/clubs-chess__anon/mobile-dark-en/diff.png",
+            "preview": "images/clubs-chess__anon/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.054054158160317396,
+          "files": {
+            "before": "images/clubs-chess__anon/mobile-dark-ru/before.png",
+            "after": "images/clubs-chess__anon/mobile-dark-ru/after.png",
+            "diff": "images/clubs-chess__anon/mobile-dark-ru/diff.png",
+            "preview": "images/clubs-chess__anon/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/clubs/chess",
+      "route": "/clubs/$slug/",
+      "url": "/clubs/chess",
+      "persona": "clubs-leader",
+      "state": null,
+      "caseId": "clubs-chess__clubs-leader",
+      "items": [
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.06835078136853284,
+          "files": {
+            "before": "images/clubs-chess__clubs-leader/mobile-light-en/before.png",
+            "after": "images/clubs-chess__clubs-leader/mobile-light-en/after.png",
+            "diff": "images/clubs-chess__clubs-leader/mobile-light-en/diff.png",
+            "preview": "images/clubs-chess__clubs-leader/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.04276032974257826,
+          "files": {
+            "before": "images/clubs-chess__clubs-leader/mobile-light-ru/before.png",
+            "after": "images/clubs-chess__clubs-leader/mobile-light-ru/after.png",
+            "diff": "images/clubs-chess__clubs-leader/mobile-light-ru/diff.png",
+            "preview": "images/clubs-chess__clubs-leader/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.07668158600111263,
+          "files": {
+            "before": "images/clubs-chess__clubs-leader/mobile-dark-en/before.png",
+            "after": "images/clubs-chess__clubs-leader/mobile-dark-en/after.png",
+            "diff": "images/clubs-chess__clubs-leader/mobile-dark-en/diff.png",
+            "preview": "images/clubs-chess__clubs-leader/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.04363146715217721,
+          "files": {
+            "before": "images/clubs-chess__clubs-leader/mobile-dark-ru/before.png",
+            "after": "images/clubs-chess__clubs-leader/mobile-dark-ru/after.png",
+            "diff": "images/clubs-chess__clubs-leader/mobile-dark-ru/diff.png",
+            "preview": "images/clubs-chess__clubs-leader/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/clubs/chess",
+      "route": "/clubs/$slug/",
+      "url": "/clubs/chess",
+      "persona": "student",
+      "state": null,
+      "caseId": "clubs-chess__student",
+      "items": [
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.04485022032191843,
+          "files": {
+            "before": "images/clubs-chess__student/mobile-light-en/before.png",
+            "after": "images/clubs-chess__student/mobile-light-en/after.png",
+            "diff": "images/clubs-chess__student/mobile-light-en/diff.png",
+            "preview": "images/clubs-chess__student/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.04591979497639875,
+          "files": {
+            "before": "images/clubs-chess__student/mobile-light-ru/before.png",
+            "after": "images/clubs-chess__student/mobile-light-ru/after.png",
+            "diff": "images/clubs-chess__student/mobile-light-ru/diff.png",
+            "preview": "images/clubs-chess__student/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.053826540618993446,
+          "files": {
+            "before": "images/clubs-chess__student/mobile-dark-en/before.png",
+            "after": "images/clubs-chess__student/mobile-dark-en/after.png",
+            "diff": "images/clubs-chess__student/mobile-dark-en/diff.png",
+            "preview": "images/clubs-chess__student/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.05504648334837014,
+          "files": {
+            "before": "images/clubs-chess__student/mobile-dark-ru/before.png",
+            "after": "images/clubs-chess__student/mobile-dark-ru/after.png",
+            "diff": "images/clubs-chess__student/mobile-dark-ru/diff.png",
+            "preview": "images/clubs-chess__student/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/music-room/",
+      "route": "/music-room/",
+      "url": "/music-room/",
+      "persona": "anon",
+      "state": null,
+      "caseId": "music-room__anon",
+      "items": [
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.0035896210846529707,
+          "files": {
+            "before": "images/music-room__anon/tablet-dark-en/before.png",
+            "after": "images/music-room__anon/tablet-dark-en/after.png",
+            "diff": "images/music-room__anon/tablet-dark-en/diff.png",
+            "preview": "images/music-room__anon/tablet-dark-en/preview.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "problems": {
+    "head": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-en",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ],
+    "base": []
+  }
+}

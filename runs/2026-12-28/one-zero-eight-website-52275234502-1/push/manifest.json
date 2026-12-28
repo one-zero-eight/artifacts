@@ -1,0 +1,71 @@
+{
+  "kind": "push",
+  "base": {
+    "sha": "c4dd6b14591d18d0cf9e3dfb2a84f3f25e59e4d1",
+    "label": "fork point from main"
+  },
+  "head": {
+    "sha": "1c54558b863d47f080370332ee9783d3a1318d22"
+  },
+  "counts": {
+    "changed": 1,
+    "added": 0,
+    "removed": 0,
+    "unchanged": 1969
+  },
+  "groups": [
+    {
+      "page": "/music-room/",
+      "route": "/music-room/",
+      "url": "/music-room/",
+      "persona": "anon",
+      "state": null,
+      "caseId": "music-room__anon",
+      "items": [
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.0027235233011406296,
+          "files": {
+            "before": "images/music-room__anon/mobile-light-ru/before.png",
+            "after": "images/music-room__anon/mobile-light-ru/after.png",
+            "diff": "images/music-room__anon/mobile-light-ru/diff.png",
+            "preview": "images/music-room__anon/mobile-light-ru/preview.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "problems": {
+    "head": [],
+    "base": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-en",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room__student",
+        "variant": "mobile-dark-ru",
+        "page": "/music-room/",
+        "persona": "student",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ]
+  }
+}

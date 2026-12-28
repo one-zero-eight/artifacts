@@ -1,0 +1,164 @@
+{
+  "kind": "push",
+  "base": {
+    "sha": "739dcf0bc152fd605474caf268b5870e32a3d748",
+    "label": "previous state of the branch"
+  },
+  "head": {
+    "sha": "d4f9748844f006f9a0748c380d8664685f7f22f8"
+  },
+  "counts": {
+    "changed": 12,
+    "added": 0,
+    "removed": 0,
+    "unchanged": 1502
+  },
+  "groups": [
+    {
+      "page": "/catix/admin/",
+      "route": "/catix/admin/",
+      "url": "/catix/admin/",
+      "persona": "admin",
+      "state": null,
+      "caseId": "catix-admin__admin",
+      "items": [
+        {
+          "variant": "desktop-light-en",
+          "status": "changed",
+          "diffRatio": 0.009412137994692512,
+          "files": {
+            "before": "images/catix-admin__admin/desktop-light-en/before.png",
+            "after": "images/catix-admin__admin/desktop-light-en/after.png",
+            "diff": "images/catix-admin__admin/desktop-light-en/diff.png",
+            "preview": "images/catix-admin__admin/desktop-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-light-ru",
+          "status": "changed",
+          "diffRatio": 0.012406253605630553,
+          "files": {
+            "before": "images/catix-admin__admin/desktop-light-ru/before.png",
+            "after": "images/catix-admin__admin/desktop-light-ru/after.png",
+            "diff": "images/catix-admin__admin/desktop-light-ru/diff.png",
+            "preview": "images/catix-admin__admin/desktop-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-en",
+          "status": "changed",
+          "diffRatio": 0.01007990077304719,
+          "files": {
+            "before": "images/catix-admin__admin/desktop-dark-en/before.png",
+            "after": "images/catix-admin__admin/desktop-dark-en/after.png",
+            "diff": "images/catix-admin__admin/desktop-dark-en/diff.png",
+            "preview": "images/catix-admin__admin/desktop-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "desktop-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.01320237683166032,
+          "files": {
+            "before": "images/catix-admin__admin/desktop-dark-ru/before.png",
+            "after": "images/catix-admin__admin/desktop-dark-ru/after.png",
+            "diff": "images/catix-admin__admin/desktop-dark-ru/diff.png",
+            "preview": "images/catix-admin__admin/desktop-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.014074711453858496,
+          "files": {
+            "before": "images/catix-admin__admin/tablet-light-en/before.png",
+            "after": "images/catix-admin__admin/tablet-light-en/after.png",
+            "diff": "images/catix-admin__admin/tablet-light-en/diff.png",
+            "preview": "images/catix-admin__admin/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.01855170539827131,
+          "files": {
+            "before": "images/catix-admin__admin/tablet-light-ru/before.png",
+            "after": "images/catix-admin__admin/tablet-light-ru/after.png",
+            "diff": "images/catix-admin__admin/tablet-light-ru/diff.png",
+            "preview": "images/catix-admin__admin/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.015080741162465711,
+          "files": {
+            "before": "images/catix-admin__admin/tablet-dark-en/before.png",
+            "after": "images/catix-admin__admin/tablet-dark-en/after.png",
+            "diff": "images/catix-admin__admin/tablet-dark-en/diff.png",
+            "preview": "images/catix-admin__admin/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.01974427652122906,
+          "files": {
+            "before": "images/catix-admin__admin/tablet-dark-ru/before.png",
+            "after": "images/catix-admin__admin/tablet-dark-ru/after.png",
+            "diff": "images/catix-admin__admin/tablet-dark-ru/diff.png",
+            "preview": "images/catix-admin__admin/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.1771716378859236,
+          "files": {
+            "before": "images/catix-admin__admin/mobile-light-en/before.png",
+            "after": "images/catix-admin__admin/mobile-light-en/after.png",
+            "diff": "images/catix-admin__admin/mobile-light-en/diff.png",
+            "preview": "images/catix-admin__admin/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.052454733260420466,
+          "files": {
+            "before": "images/catix-admin__admin/mobile-light-ru/before.png",
+            "after": "images/catix-admin__admin/mobile-light-ru/after.png",
+            "diff": "images/catix-admin__admin/mobile-light-ru/diff.png",
+            "preview": "images/catix-admin__admin/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.18008634222919936,
+          "files": {
+            "before": "images/catix-admin__admin/mobile-dark-en/before.png",
+            "after": "images/catix-admin__admin/mobile-dark-en/after.png",
+            "diff": "images/catix-admin__admin/mobile-dark-en/diff.png",
+            "preview": "images/catix-admin__admin/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.05600923563008871,
+          "files": {
+            "before": "images/catix-admin__admin/mobile-dark-ru/before.png",
+            "after": "images/catix-admin__admin/mobile-dark-ru/after.png",
+            "diff": "images/catix-admin__admin/mobile-dark-ru/diff.png",
+            "preview": "images/catix-admin__admin/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "problems": {
+    "head": [],
+    "base": []
+  }
+}

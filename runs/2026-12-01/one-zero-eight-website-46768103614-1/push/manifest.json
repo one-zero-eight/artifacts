@@ -1,0 +1,247 @@
+{
+  "kind": "push",
+  "base": {
+    "sha": "bd494b7a07d29b1de6d030d173cd401c608c2f4e",
+    "label": "previous state of the branch"
+  },
+  "head": {
+    "sha": "a117b63d01004400df302e5f51facd2e3201e33f"
+  },
+  "counts": {
+    "changed": 16,
+    "added": 0,
+    "removed": 0,
+    "unchanged": 1498
+  },
+  "groups": [
+    {
+      "page": "/catix/",
+      "route": "/catix/",
+      "url": "/catix/",
+      "persona": "student",
+      "state": null,
+      "caseId": "catix__student",
+      "items": [
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.000006469644428342218,
+          "files": {
+            "before": "images/catix__student/tablet-light-en/before.png",
+            "after": "images/catix__student/tablet-light-en/after.png",
+            "diff": "images/catix__student/tablet-light-en/diff.png",
+            "preview": "images/catix__student/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.000006469644428342218,
+          "files": {
+            "before": "images/catix__student/tablet-light-ru/before.png",
+            "after": "images/catix__student/tablet-light-ru/after.png",
+            "diff": "images/catix__student/tablet-light-ru/diff.png",
+            "preview": "images/catix__student/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.000006469644428342218,
+          "files": {
+            "before": "images/catix__student/tablet-dark-en/before.png",
+            "after": "images/catix__student/tablet-dark-en/after.png",
+            "diff": "images/catix__student/tablet-dark-en/diff.png",
+            "preview": "images/catix__student/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.000006469644428342218,
+          "files": {
+            "before": "images/catix__student/tablet-dark-ru/before.png",
+            "after": "images/catix__student/tablet-dark-ru/after.png",
+            "diff": "images/catix__student/tablet-dark-ru/diff.png",
+            "preview": "images/catix__student/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.000016924769400016926,
+          "files": {
+            "before": "images/catix__student/mobile-light-en/before.png",
+            "after": "images/catix__student/mobile-light-en/after.png",
+            "diff": "images/catix__student/mobile-light-en/diff.png",
+            "preview": "images/catix__student/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.000016126431220770844,
+          "files": {
+            "before": "images/catix__student/mobile-light-ru/before.png",
+            "after": "images/catix__student/mobile-light-ru/after.png",
+            "diff": "images/catix__student/mobile-light-ru/diff.png",
+            "preview": "images/catix__student/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.000016924769400016926,
+          "files": {
+            "before": "images/catix__student/mobile-dark-en/before.png",
+            "after": "images/catix__student/mobile-dark-en/after.png",
+            "diff": "images/catix__student/mobile-dark-en/diff.png",
+            "preview": "images/catix__student/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.000016126431220770844,
+          "files": {
+            "before": "images/catix__student/mobile-dark-ru/before.png",
+            "after": "images/catix__student/mobile-dark-ru/after.png",
+            "diff": "images/catix__student/mobile-dark-ru/diff.png",
+            "preview": "images/catix__student/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/catix/ (chat)",
+      "route": "/catix/",
+      "url": "/catix?chat=chat-dorms",
+      "persona": "student",
+      "state": null,
+      "caseId": "catix-chat__student",
+      "items": [
+        {
+          "variant": "tablet-light-en",
+          "status": "changed",
+          "diffRatio": 0.000006469644428342218,
+          "files": {
+            "before": "images/catix-chat__student/tablet-light-en/before.png",
+            "after": "images/catix-chat__student/tablet-light-en/after.png",
+            "diff": "images/catix-chat__student/tablet-light-en/diff.png",
+            "preview": "images/catix-chat__student/tablet-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-light-ru",
+          "status": "changed",
+          "diffRatio": 0.000006469644428342218,
+          "files": {
+            "before": "images/catix-chat__student/tablet-light-ru/before.png",
+            "after": "images/catix-chat__student/tablet-light-ru/after.png",
+            "diff": "images/catix-chat__student/tablet-light-ru/diff.png",
+            "preview": "images/catix-chat__student/tablet-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-en",
+          "status": "changed",
+          "diffRatio": 0.000006469644428342218,
+          "files": {
+            "before": "images/catix-chat__student/tablet-dark-en/before.png",
+            "after": "images/catix-chat__student/tablet-dark-en/after.png",
+            "diff": "images/catix-chat__student/tablet-dark-en/diff.png",
+            "preview": "images/catix-chat__student/tablet-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "tablet-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.000006469644428342218,
+          "files": {
+            "before": "images/catix-chat__student/tablet-dark-ru/before.png",
+            "after": "images/catix-chat__student/tablet-dark-ru/after.png",
+            "diff": "images/catix-chat__student/tablet-dark-ru/diff.png",
+            "preview": "images/catix-chat__student/tablet-dark-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-en",
+          "status": "changed",
+          "diffRatio": 0.000018057060310581436,
+          "files": {
+            "before": "images/catix-chat__student/mobile-light-en/before.png",
+            "after": "images/catix-chat__student/mobile-light-en/after.png",
+            "diff": "images/catix-chat__student/mobile-light-en/diff.png",
+            "preview": "images/catix-chat__student/mobile-light-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-light-ru",
+          "status": "changed",
+          "diffRatio": 0.000018057060310581436,
+          "files": {
+            "before": "images/catix-chat__student/mobile-light-ru/before.png",
+            "after": "images/catix-chat__student/mobile-light-ru/after.png",
+            "diff": "images/catix-chat__student/mobile-light-ru/diff.png",
+            "preview": "images/catix-chat__student/mobile-light-ru/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-en",
+          "status": "changed",
+          "diffRatio": 0.000018057060310581436,
+          "files": {
+            "before": "images/catix-chat__student/mobile-dark-en/before.png",
+            "after": "images/catix-chat__student/mobile-dark-en/after.png",
+            "diff": "images/catix-chat__student/mobile-dark-en/diff.png",
+            "preview": "images/catix-chat__student/mobile-dark-en/preview.webp"
+          }
+        },
+        {
+          "variant": "mobile-dark-ru",
+          "status": "changed",
+          "diffRatio": 0.000018057060310581436,
+          "files": {
+            "before": "images/catix-chat__student/mobile-dark-ru/before.png",
+            "after": "images/catix-chat__student/mobile-dark-ru/after.png",
+            "diff": "images/catix-chat__student/mobile-dark-ru/diff.png",
+            "preview": "images/catix-chat__student/mobile-dark-ru/preview.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "problems": {
+    "head": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-light-en",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ],
+    "base": [
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-en",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      },
+      {
+        "caseId": "music-room-instructions__anon",
+        "variant": "mobile-dark-ru",
+        "page": "/music-room/instructions",
+        "persona": "anon",
+        "messages": [
+          "The page kept changing: consecutive screenshots differ"
+        ]
+      }
+    ]
+  }
+}
